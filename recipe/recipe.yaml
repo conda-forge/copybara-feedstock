@@ -1,5 +1,5 @@
 context:
-  version: "20260727"
+  version: "20260914"
 
 package:
   name: copybara
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/google/copybara/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 021984ff2bc9fda9a916c0ee644221b6f8f3eeda5092426bed64219e1a5d65de
+  sha256: ac4ace746cf0c3e7f05624dc043e2d35188bbe75ae6e51f38a7995e4a55d304b
 
 build:
   number: 0

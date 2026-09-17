@@ -1,5 +1,3 @@
-build_platform:
-  osx_arm64: osx_64
 conda_build:
   error_overlinking: true
 conda_build_tool: rattler-build
@@ -15,3 +13,5 @@ workflow_settings:
   store_build_artifacts:
     - platform: win_64
       value: true
+provider:
+  osx_arm64: default
