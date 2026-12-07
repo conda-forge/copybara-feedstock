@@ -10,7 +10,7 @@ source:
   sha256: 021984ff2bc9fda9a916c0ee644221b6f8f3eeda5092426bed64219e1a5d65de
 
 build:
-  number: 0
+  number: 1
   script:
     - if: unix
       then: bash ${RECIPE_DIR}/build.sh
