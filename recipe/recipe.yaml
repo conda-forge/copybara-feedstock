@@ -1,5 +1,5 @@
 context:
-  version: "20260727"
+  version: "20261207"
 
 package:
   name: copybara
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/google/copybara/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 021984ff2bc9fda9a916c0ee644221b6f8f3eeda5092426bed64219e1a5d65de
+  sha256: 444fef354deb6d075a9fd864e0e4d9198ba31d4421a1eeab7825bf85f81780e5
 
 build:
-  number: 1
+  number: 0
   script:
     - if: unix
       then: bash ${RECIPE_DIR}/build.sh
@@ -23,11 +23,11 @@ requirements:
     - ${{ compiler('c') }}
     - ${{ stdlib('c') }}
     - bazel >=7
-    - openjdk >=21
+    - openjdk >=25
     - maven
     - git
   run:
-    - openjdk >=21
+    - openjdk >=25
     - git
 
 tests:

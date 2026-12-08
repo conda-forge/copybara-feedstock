@@ -6,8 +6,8 @@ set -euxo pipefail
 
 # Build the deploy JAR
 bazel build //java/com/google/copybara:copybara_deploy.jar \
-    --java_runtime_version=21 \
-    --tool_java_runtime_version=21 \
+    --java_runtime_version=25 \
+    --tool_java_runtime_version=25 \
     --stamp \
     --embed_label="${PKG_VERSION}" \
     --verbose_failures
