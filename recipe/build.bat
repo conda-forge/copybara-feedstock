@@ -13,8 +13,8 @@ if not exist "%BAZEL_OUTPUT_USER_ROOT%" mkdir "%BAZEL_OUTPUT_USER_ROOT%"
 
 :: Build copybara using Bazel.
 bazel "--output_user_root=%BAZEL_OUTPUT_USER_ROOT%" build //java/com/google/copybara:copybara_deploy.jar ^
-    --java_runtime_version=21 ^
-    --tool_java_runtime_version=21 ^
+    --java_runtime_version=25 ^
+    --tool_java_runtime_version=25 ^
     --repo_contents_cache= ^
     --stamp ^
     --embed_label=%PKG_VERSION% ^
